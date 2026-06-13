@@ -18,13 +18,12 @@
 
 ## 安装
 
-1. 下载对应版本：
-   - [Chrome]([https://github.com/xxx/scau-jw-assistant/releases](https://github.com/Weather174/SCAU-Course-Assistant/releases/download/v1.0.0/chrome.zip)) / [Edge]([https://github.com/xxx/scau-jw-assistant/releases](https://github.com/Weather174/SCAU-Course-Assistant/releases/download/v1.0.0/chrome.zip))
-   - 或下载源码自行打包
+1. Releases中下载(或下载源码自行打包)
 2. 解压 zip
 3. 打开 `chrome://extensions`（Edge：`edge://extensions`），开启**开发者模式**
 4. 点击「加载已解压的扩展程序」，选择解压后的文件夹
 
+1. 
 ## 使用说明
 
 ### 教师评价
