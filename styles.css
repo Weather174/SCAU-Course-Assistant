@@ -1,0 +1,216 @@
+/* ===== 教师评价按钮 ===== */
+.scau-rate-btn {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #428bca;
+  background: #fff;
+  border: 1px solid #428bca;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  vertical-align: middle;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.scau-rate-btn:hover {
+  color: #fff;
+  background: #428bca;
+  border-color: #357ebd;
+}
+
+.scau-rate-btn:active {
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== 抢课面板 ===== */
+.scau-snipe-panel {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  width: 290px;
+  max-height: 420px;
+  background: #fff;
+  border: 2px solid #5cb85c;
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  z-index: 2147483647;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: scau-panel-in 0.3s ease;
+}
+
+@keyframes scau-panel-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.scau-snipe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #5cb85c;
+  color: #fff;
+  font-weight: bold;
+  cursor: default;
+  user-select: none;
+}
+
+.scau-snipe-toggle {
+  cursor: pointer;
+  padding: 0 6px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.scau-snipe-close {
+  cursor: pointer;
+  padding: 0 4px;
+  font-size: 18px;
+  line-height: 1;
+  opacity: 0.7;
+}
+
+.scau-snipe-close:hover {
+  opacity: 1;
+}
+
+.scau-snipe-footer {
+  border-top: 1px solid #eee;
+  padding: 6px 8px;
+  background: #fafafa;
+  border-radius: 0 0 4px 4px;
+}
+
+.scau-snipe-disclaimer {
+  margin: 0;
+  font-size: 10px;
+  color: #bbb;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.scau-snipe-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.scau-snipe-courses {
+  margin-bottom: 8px;
+}
+
+.scau-snipe-course {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px;
+  font-size: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 6px;
+}
+
+.scau-snipe-course:last-child {
+  border-bottom: none;
+}
+
+.scau-snipe-course-name {
+  font-weight: bold;
+  color: #333;
+  white-space: nowrap;
+}
+
+.scau-snipe-course-jxb {
+  color: #888;
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scau-snipe-course-status {
+  margin-left: auto;
+  font-size: 11px;
+  white-space: nowrap;
+  min-width: 60px;
+  text-align: right;
+}
+
+.scau-snipe-ctrl {
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+}
+
+.scau-snipe-ctrl-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scau-snipe-btn {
+  padding: 6px 16px;
+  font-size: 13px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  color: #fff;
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+.scau-snipe-start {
+  background: #d9534f;
+}
+
+.scau-snipe-start:hover {
+  background: #c9302c;
+}
+
+.scau-snipe-stop {
+  background: #5bc0de;
+}
+
+.scau-snipe-stop:hover {
+  background: #46b8da;
+}
+
+.scau-snipe-interval-wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.scau-snipe-interval {
+  width: 65px;
+  padding: 4px 6px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  text-align: center;
+}
+
+.scau-snipe-interval-unit {
+  font-size: 12px;
+  color: #888;
+}
+
+/* remove old item styles */
+.scau-snipe-item,
+.scau-snipe-item-name,
+.scau-snipe-item-jxb,
+.scau-snipe-item-status,
+.scau-snipe-item-ctrl {
+  display: none;
+}
+
+.scau-snipe-empty {
+  color: #999;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 12px;
+}

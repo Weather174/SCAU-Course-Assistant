@@ -1,0 +1,4 @@
+*.har
+*.html
+*.zip
+.DS_Store
